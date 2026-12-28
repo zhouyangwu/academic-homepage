@@ -1,65 +1,51 @@
-# IC academic homepage
+# Zhouyang Wu | Fudan University
 
-A single-page English website for a researcher in integrated circuit design. The profile, publications, plots and chip illustration are examples. Replace them before publication.
+Open `index.html` in a browser to preview the homepage. Save changes in a text editor, then refresh the page. No installation or build step is needed.
 
-## Preview
+## Editing the page
 
-Open `index.html` in a browser. The styles, illustrations and scripts are included in this file. No packages or build step are needed.
-
-## Edit the page
-
-Search for these terms in `index.html`.
-
-| Search term | What to edit |
+| Search in `index.html` | Content |
 | --- | --- |
-| `Your Name` | Page title, introduction and publication bylines |
-| `id="about"` | Position, department, university, research summary and links |
-| `<figure>` | Chip illustration and caption |
-| `id="publications"` | Replace each sample article with a real title, authors, venue, year and abstract. Link to the DOI or an authorized PDF. |
-| `id="research"` | Research interests |
-| `your.name@example.com` | Email address in both the link and its label |
-| `<style>` | Fonts, colors, spacing and responsive layout |
+| `class="profile"` | Name, position, affiliation, portrait and email link |
+| `id="about"` | Biography |
+| `id="interests"` | Research interests |
+| `id="publications"` | Conference papers, journal articles and preprints |
+| `id="education"` | University, degree and dates |
+| `id="internships"` | Internship roles, organizations and dates |
+| `id="awards"` | Award names, institutions and years |
+| `<style>` | Typography, colors and responsive layout |
 
-To replace the generated illustration or plot with an image, put the file in an `assets/` directory, use a relative image path and add descriptive alt text. The spectrum plot and chip diagram are drawn in the final script. Remove the corresponding drawing code if you remove its target element. If you replace both with images, remove the entire script.
+To add a publication, copy one complete `<li>` within the corresponding publication group. Update its reference number, title, author list, venue, status, links and accessible labels. Highlight your name using `<strong>`.
+
+To add internships or awards, replace the paragraph marked `class="pending"` in the relevant section with a list like the one in Education. Add one list item per entry.
+
+```html
+<ul>
+  <li>Role or award, institution
+    <span class="dates">Year or date range</span>
+    <p class="detail">Optional description</p>
+  </li>
+</ul>
+```
+
+The profile photo is `bio.png` next to `index.html`. If you change the filename or image dimensions, update the image tag in the header to match. The full photo is displayed without cropping.
 
 ## Before publishing
 
-- Use only material cleared for public release, including die photos, layout images and measurements.
-- Replace example data, update the footer and remove the sample notice in the publications section.
+- Check dates, email and affiliation. Fill in the internship and award entries or hide empty sections and their navigation links.
+- Use only material cleared for public release.
 - Remove the `noindex` meta tag when the page is ready for search engines. It does not restrict access.
-- Check links, headings and images on a phone and a desktop browser.
 
-## First GitHub sync
+## Sync changes to the existing GitHub repository
 
-From the repository root, install the GitHub CLI if needed and sign in to the intended account.
-
-```sh
-brew install gh
-gh auth login --hostname github.com --git-protocol https --web
-gh auth status
-```
-
-Choose Git authentication when prompted. Check the commit author information and the files you are about to upload.
-
-```sh
-git log -1 --format='%an <%ae>'
-git ls-files
-```
-
-To create a new private repository under your account and push the local branch, run the following command once.
-
-```sh
-gh repo create academic-homepage --private --source=. --remote=origin --push
-```
-
-## Later updates
+Review the changes before committing and pushing.
 
 ```sh
 git status
-git add index.html
+git add index.html README.md bio.png
 git diff --cached
 git commit -m "Update academic homepage"
 git push origin main
 ```
 
-Stage any new assets explicitly, for example `git add assets/die.jpg`. Pushing the code and publishing a website are separate steps.
+Add new images separately with `git add assets/filename.jpg`. If GitHub Pages or another deployment workflow is active, a push may also update the live website.

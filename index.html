@@ -4,233 +4,242 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Your Name | Integrated Circuits</title>
+<title>Zhouyang Wu 伍洲扬 | Fudan University</title>
+<meta name="description" content="Zhouyang Wu (伍洲扬) studies integrated circuit design at Fudan University in Shanghai, China.">
 <style>
-:root{--ink:#101d35;--muted:#485b72;--blue:#174dc1;--line:#d7e0ec;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+:root{
+  --paper:#fff;
+  --canvas:#f0f2f4;
+  --text:#24272b;
+  --secondary:#5d646c;
+  --link:#365f83;
+  --heading:#446b90;
+  --rule:#d0d5da;
+  --edge:#e0e4e8;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:22px}
-body{margin:0;font:1rem/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff}
-main,header,footer{width:min(1090px,88%);margin:auto}
-a{color:inherit;text-decoration:none}
-a:hover,summary:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
-:focus-visible{outline:3px solid #3772ee;outline-offset:4px}
-header,nav,.brand,.links,footer,.head{display:flex;align-items:center}
-header,footer,.head{justify-content:space-between}
-header{height:80px;border-bottom:1px solid var(--line)}
-.brand{font-size:1.04rem;letter-spacing:-.02em;gap:12px;font-weight:600}
-.brand svg{color:var(--blue);width:34px}
-nav{gap:32px;font-size:.95rem;font-weight:500}
-h1,h2,h3,p,figure{margin:0}
-h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.09;letter-spacing:-.045em}
-h1{font-size:clamp(4rem,6.6vw,5.75rem);margin:14px 0}
-h2{font-size:clamp(2rem,4vw,2.85rem)}
-h3{font-size:1.25rem;line-height:1.35;letter-spacing:-.018em;font-weight:600}
-.small{font:500 .8rem/1.5 var(--mono);letter-spacing:.075em;text-transform:uppercase;color:var(--blue)}
-#about{display:grid;grid-template-columns:1.15fr 1fr;gap:5%;align-items:center;padding:56px 0 60px}
-.bio{max-width:510px}
-.affiliation{font-size:1.13rem;line-height:1.5}
-.intro{margin:22px 0 26px;color:var(--muted);font-size:1.125rem;line-height:1.65}
-.links{gap:20px;flex-wrap:wrap}
-.links a{font-size:.96rem;font-weight:500;color:var(--blue);display:inline-flex;align-items:center;gap:8px}
-.links svg{width:18px;height:18px}
-.links a:first-child{padding:9px 16px;color:white;background:var(--blue);border-radius:5px}
-.links a:first-child:hover{background:#123a90;text-decoration:none}
-figure{position:relative;background:#eff5fc;border:1px solid #dae4f1;overflow:hidden;border-radius:8px}
-canvas,figure img{display:block;width:100%;height:auto}
-figcaption{position:absolute;bottom:12px;left:15px;font:.76rem var(--mono);color:#445a7b;background:#eff5fcdd;padding:2px 4px}
-section+section,footer{border-top:1px solid var(--line)}
-section+section{padding:46px 0}
-.head{gap:16px;flex-wrap:wrap;margin-bottom:8px}
-.note{font-size:.85rem;color:var(--muted)}
-article{display:grid;grid-template-columns:24% 1fr;gap:34px;align-items:start;padding:28px 0}
-article+article{border-top:1px solid #e6ecf4}
-article:last-child{padding-bottom:0}
-article h3{margin:5px 0 8px;font-size:clamp(1.25rem,2.1vw,1.52rem);font-weight:550}
-article p,.topics p,footer{color:var(--muted)}
-.plot{background:#f4f8fc;width:100%;border-radius:5px;border:1px solid #dee6f1}
-summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:7px;color:var(--blue);font-size:.95rem;font-weight:500;margin-top:12px}
-summary::-webkit-details-marker{display:none}
-summary:before{content:'+';font:1.15rem var(--mono)}
-details[open] summary:before{content:'−'}
-details p{max-width:66ch;margin-top:8px}
-.topics{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:30px}
-.topics h3{margin:0 0 8px}
-#contact{display:flex;gap:22px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
-#contact a{color:var(--blue);font-size:1.2rem}
-footer{padding:24px 0 36px;font-size:.85rem;gap:18px}
-footer a{white-space:nowrap}
-@media(max-width:850px){
-#about{gap:4%}.intro{font-size:1.03rem}.links{gap:14px}nav{gap:20px}
-article{grid-template-columns:30% 1fr;gap:22px}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{
+  margin:0;
+  background:var(--canvas);
+  color:var(--text);
+  font:1.08rem/1.65 Georgia,"Times New Roman",serif;
 }
-@media(max-width:740px){
-header{display:block;height:auto;padding:17px 0}nav{margin-top:16px;justify-content:space-between;gap:8px;font-size:.88rem}
-#about,.topics{grid-template-columns:1fr;gap:28px}
-#about{padding:36px 0}h1{font-size:clamp(3.2rem,14vw,4.7rem)}
-.bio{max-width:none}.affiliation{font-size:1.03rem}.intro{margin:16px 0 20px}
-figure{max-width:480px;width:100%;justify-self:center}
-section+section{padding:34px 0}
-article{grid-template-columns:1fr;gap:16px}article .plot{width:min(100%,340px)}
-footer{align-items:flex-start}
+.page{
+  width:min(87%,68rem);
+  margin:2.4rem auto;
+  padding:3.3rem 3.1rem 1.65rem;
+  background:var(--paper);
+  border:1px solid var(--edge);
 }
-@media(max-width:350px){
-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px}
-.brand{gap:7px;font-size:.95rem}
-h1{font-size:15vw}
-.links{gap:14px}
-#contact a{font-size:1rem;overflow-wrap:anywhere}
+h1,h2,p,ul,figure{margin:0}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:.25rem}
+.skip{position:absolute;left:-1000vw}
+.skip:focus{left:1rem;top:1rem;padding:.3rem .8rem;background:var(--paper)}
+.profile{display:grid;grid-template-columns:10rem 1fr;align-items:center;gap:2rem}
+figure img{display:block;width:100%;height:auto}
+h1,h2{color:var(--heading);line-height:1.25}
+h1{font-size:2rem;margin-bottom:.6rem}
+h1 span{display:inline-block;white-space:nowrap;font:400 .78em/1.35 "Songti SC","Noto Serif CJK SC",Georgia,serif}
+.role{font-weight:bold}
+.affiliation{font-size:1rem;color:var(--secondary);line-height:1.55}
+.email{margin-top:.55rem;overflow-wrap:anywhere}
+.profile-links{margin-top:.4rem;font-size:1rem}
+.profile-links a{white-space:nowrap}
+.profile-links span{margin:0 .55rem;color:#97a3ad}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.6rem;border-block:1px solid var(--edge);margin-top:2rem;padding:.67rem 0;font-size:.95rem}
+section{margin-top:1.9rem}
+main section:first-child{margin-top:1.6rem}
+h2{font-size:1.55rem;border-bottom:1px solid var(--rule);padding-bottom:.36rem;margin-bottom:.7rem}
+ul{list-style-type:square;padding-left:1.55rem}
+li::marker{font-size:.86em}
+li+li{margin-top:.5rem}
+.dates{display:inline-block;margin-left:.65rem;white-space:nowrap}
+.dates,.pending,.detail{font-size:1rem;color:var(--secondary)}
+.pending{font-style:italic}
+#publications h3{margin:1.15rem 0 .45rem;font-size:1.18rem;line-height:1.4;color:var(--text)}
+#publications li{line-height:1.55;break-inside:avoid}
+#publications li+li{margin-top:1rem}
+.paper-title{font-weight:bold;text-wrap:pretty}
+.paper-number{margin-right:.22rem}
+.authors,.venue,.resources{margin-top:.14rem;font-size:1rem}
+.authors strong{white-space:nowrap}
+.venue{color:var(--secondary)}
+.status{font-size:.92rem;margin-left:.48rem;white-space:nowrap;font-style:normal;color:#386b4e}
+.preprint{color:#87551a}
+.resources{color:var(--secondary)}
+.resources a{margin:0 .2rem}
+.resources span+span{margin-left:.5rem}
+footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:2.5rem;padding-top:1.1rem;border-top:1px solid var(--edge);font-size:.92rem;color:var(--secondary)}
+@media(max-width:900px){
+  .page{width:93%;margin:1.3rem auto;padding:2.2rem}
+  .profile{grid-template-columns:9rem 1fr;gap:1.5rem}
+}
+@media(max-width:680px){
+  body{font-size:1.03rem;background:var(--paper)}
+  .page{width:100%;margin:0;padding:1.9rem 5.5% 1.4rem;border:0}
+  .profile{grid-template-columns:5.7rem 1fr;column-gap:1rem;row-gap:.65rem}
+  .identity{display:contents}
+  .primary{grid-column:2;grid-row:1;line-height:1.45}
+  .contact{grid-column:1/-1}
+  h1{font-size:clamp(1.34rem,5vw,1.7rem);margin-bottom:.28rem}
+  h1 span{font-size:.78em}
+  .affiliation{font-size:.96rem}
+  .email{margin-top:.38rem}
+  nav{margin-top:1.35rem;justify-content:space-between;gap:.45rem .7rem;font-size:.94rem}
+  h2{font-size:1.42rem}
+  section,main section:first-child{margin-top:1.45rem}
+  .dates{margin:0;display:block}
+  ul{padding-left:1.25rem}
+}
+@media(max-width:660px){
+  nav{display:grid;grid-template-columns:repeat(3,max-content);justify-content:space-between;gap:.45rem .3rem}
+  nav a{white-space:nowrap}
+}
+@media(max-width:385px){
+  nav{grid-template-columns:repeat(2,max-content);justify-content:start;column-gap:1.2rem}
+}
+@media(max-width:275px){
+  nav{display:flex;flex-direction:column;gap:.25rem}
+}
+@media(max-width:365px){
+  nav{column-gap:1rem}
+  .profile{grid-template-columns:4.7rem 1fr;column-gap:.7rem}
+  h1 span{display:block}
+}
+@media(max-width:325px){
+  .profile{display:block;text-align:center}
+  figure{width:7.5rem;margin:0 auto 1rem}
+  .contact{margin-top:.65rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  .page{width:100%;margin:0;padding:0;border:none}
+  body{background:white}
+  nav,footer,.skip{display:none}
+  section:not(#publications){break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
 </style>
 </head>
 <body id="top">
-<!-- Template preview. Replace all example text, institutions, illustrations and contact details before publishing. -->
-<header>
-<a class="brand" href="#top"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="7" y="7" width="22" height="22" rx="2"/><path d="M12 2v5m6-5v5m6-5v5M12 29v5m6-5v5m6-5v5M2 12h5m-5 6h5m-5 6h5m22-12h5m-5 6h5m-5 6h5"/><path fill="currentColor" stroke="none" d="M12 12h12v12H12z"/></svg>Integrated Circuits</a>
-<nav aria-label="Main"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-<section id="about">
-<div class="bio">
-<div class="small">PhD Student &nbsp; / &nbsp; IC Design</div>
-<h1>Your Name</h1>
-<p class="affiliation">Department of Electrical Engineering<br>Your University</p>
-<p class="intro">I design integrated circuits for low-power sensors. My research focuses on how analog interfaces and data converters can capture small signals with less energy.</p>
-<div class="links"><a href="#publications">Selected publications</a><a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="profile">
+    <figure>
+      <img src="bio.png" width="1122" height="1402" alt="Portrait of Zhouyang Wu">
+    </figure>
+    <div class="identity">
+      <div class="primary">
+        <h1>Zhouyang Wu <span lang="zh-Hans">(伍洲扬)</span></h1>
+        <p class="role">Ph.D. Student</p>
+        <p><a href="https://www.fudan.edu.cn/">Fudan University</a></p>
+      </div>
+      <div class="contact">
+        <p class="affiliation">State Key Laboratory of Integrated Chips and Systems<br>
+          College of Integrated Circuits and Micro-Nano Electronics<br>
+          Shanghai, China</p>
+        <p class="email"><strong>Email</strong> &nbsp;<a href="mailto:zywu25@m.fudan.edu.cn">zywu25@m.fudan.edu.cn</a></p>
+        <p class="profile-links">
+          <a href="https://github.com/zhouyangwu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://scholar.google.com/citations?user=qoBS7h8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="On this page">
+    <a href="#about">Biography</a>
+    <a href="#interests">Research Interests</a>
+    <a href="#publications">Publications</a>
+    <a href="#education">Education</a>
+    <a href="#internships">Internships</a>
+    <!-- <a href="#awards">Awards</a> -->
+  </nav>
+
+  <main id="main">
+    <section id="about">
+      <h2>Biography</h2>
+      <p>I am a Ph.D. student in Electronic Science and Engineering at Fudan University in Shanghai, China. I received my B.S. from Fudan University in June 2025 and began my doctoral studies later that year. My research at the State Key Laboratory of Integrated Chips and Systems focuses on integrated circuit design.</p>
+    </section>
+
+    <section id="interests">
+      <h2>Research Interests</h2>
+      <ul>
+        <li>Physically Aware Logic Synthesis</li>
+        <li>Application-Specific Arithmetic IP Generation</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <h3>Conference Papers</h3>
+      <ul>
+        <li>
+          <p class="paper-title"><span class="paper-number">C1.</span> <a href="https://doi.org/10.1109/ISCAS66217.2026.11562658" target="_blank" rel="noopener noreferrer">Layout-Aware Standard Cell Synthesis via Reparameterization Multi-Task Bayesian Optimization</a></p>
+          <p class="authors"><strong>Zhouyang Wu</strong>, Ruiyu Lyu, Keren Zhu, Zhiang Wang, Zhaori Bi, Changhao Yan, Xuan Zeng</p>
+          <p class="venue"><em>IEEE International Symposium on Circuits and Systems (ISCAS)</em>, pp. 1457–1461, 2026. <span class="status">Published</span></p>
+          <p class="resources"><span>[<a href="https://ieeexplore.ieee.org/document/11562658" aria-label="Paper for Layout-Aware Standard Cell Synthesis via Reparameterization Multi-Task Bayesian Optimization" target="_blank" rel="noopener noreferrer">Paper</a>]</span></p>
+        </li>
+      </ul>
+
+      <h3>Journal Articles</h3>
+      <ul>
+        <li>
+          <p class="paper-title"><span class="paper-number">J1.</span> <a href="https://doi.org/10.1145/3820661" target="_blank" rel="noopener noreferrer">Dataset Construction for Training LLM to Learn Analog Circuit Knowledge</a></p>
+          <p class="authors">Zihao Chen, Ji Zhuang, Jinyi Shen, Xiaoyue Ke, Xinyi Yang, Mingjie Zhou, Zhuoyao Du, Xu Yan, <strong>Zhouyang Wu</strong>, Zhenyu Xu, Jiangli Huang, Li Shang, Xuan Zeng, Fan Yang</p>
+          <p class="venue"><em>ACM Transactions on Design Automation of Electronic Systems (TODAES)</em>, 2026. <span class="status">Published</span></p>
+          <p class="resources"><span>[<a href="https://dl.acm.org/doi/10.1145/3820661" aria-label="Paper for Dataset Construction for Training LLM to Learn Analog Circuit Knowledge" target="_blank" rel="noopener noreferrer">Paper</a>]</span></p>
+        </li>
+      </ul>
+
+      <h3>Preprints</h3>
+      <ul>
+        <li>
+          <p class="paper-title"><span class="paper-number">P1.</span> <a href="https://arxiv.org/abs/2611.31986" target="_blank" rel="noopener noreferrer">Network-Guided Automated Synthesis of MAC Units for Neural Network Inference</a></p>
+          <p class="authors"><strong>Zhouyang Wu</strong>, Hongyang Pan, Chuyu Wang, Ji Zhuang, Keren Zhu, Xin Zhao, Xuan Zeng</p>
+          <p class="venue"><em>arXiv</em>:2611.31986, 2026. <span class="status preprint">Preprint</span></p>
+          <p class="resources"><span>[<a href="https://arxiv.org/pdf/2611.31986" aria-label="PDF for Network-Guided Automated Synthesis of MAC Units for Neural Network Inference" target="_blank" rel="noopener noreferrer">PDF</a>]</span><span>[<a href="https://arxiv.org/abs/2611.31986" aria-label="arXiv for Network-Guided Automated Synthesis of MAC Units for Neural Network Inference" target="_blank" rel="noopener noreferrer">arXiv</a>]</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>Ph.D. in Electronic Science and Engineering, <a href="https://www.fudan.edu.cn/">Fudan University</a>
+          <span class="dates">2025–Present</span>
+        </li>
+        <li>B.S., <a href="https://www.fudan.edu.cn/">Fudan University</a>, Shanghai, China
+          <span class="dates">Sep. 2021–Jun. 2025</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="internships">
+      <h2>Internships</h2>
+      <ul>
+        <li>Intern, <a href="https://www.traceic.com/" target="_blank" rel="noopener noreferrer">Trace Intelligence</a>
+          <span class="dates"><time datetime="2026-09">Sep. 2026</time>–Present</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Replace the placeholder with a list of awards and years. -->
+    <!--
+    <section id="awards">
+      <h2>Awards</h2>
+      <p class="pending">Details forthcoming.</p>
+    </section>
+    -->
+  </main>
+  <footer>
+    <span>&copy; Zhouyang Wu</span>
+    <a href="#top">Back to top</a>
+  </footer>
 </div>
-<!-- Replace the figure with your own die micrograph once available. -->
-<figure>
-<canvas id="die" width="1500" height="1260" role="img" aria-label="Illustration of an integrated circuit with metal routing, capacitor arrays and gold bond wires.">Illustrative chip layout</canvas>
-<figcaption>IC layout &nbsp;/&nbsp; Illustration</figcaption>
-</figure>
-</section>
-<section id="publications">
-<div class="head"><h2>Selected publications</h2><span class="note">Sample entries · Illustrative figures</span></div>
-<!-- Duplicate an article for each paper. Replace the sample plot with an original figure and add verified PDF or DOI links. -->
-<article>
-<svg class="plot" viewBox="0 0 260 155" role="img" aria-label="Illustrative plot of a converter output spectrum">
-<g stroke="#d7e1ef" stroke-width="1"><path d="M28 22H242M28 50H242M28 78H242M28 106H242M28 130H242M70 18V130M113 18V130M156 18V130M199 18V130M242 18V130"/></g>
-<path d="M28 16V130H243" fill="none" stroke="#71819c"/><path id="spectrum" fill="none" stroke="#1b53c6" stroke-width="1.05" stroke-linejoin="round"/>
-<g fill="#4a6382" font-size="10" font-family="Arial" text-anchor="middle"><text x="135" y="145">Frequency</text><text transform="translate(16 74) rotate(-90)">Power</text></g>
-</svg>
-<div><div class="small">Conference paper &nbsp; / &nbsp; 2026</div>
-<h3>A Low-Power SAR ADC for Duty-Cycled Sensor Nodes</h3>
-<p><strong>Your Name</strong>, Coauthor A, and Coauthor B</p>
-<details><summary>Abstract</summary><p>This example explores how a successive approximation converter can wake up, sample a sensor, and return to sleep. It compares the energy needed to start the reference circuit with the energy used for conversion.</p></details>
-</div>
-</article>
-<article>
-<svg class="plot" viewBox="0 0 260 155" role="img" aria-label="Concept diagram of a differential sensor readout amplifier with feedback">
-<g fill="none" stroke="#1d51b8" stroke-width="1.7" stroke-linejoin="round"><path d="M19 66h82m-82 30h82m0-52v74l68-37zM169 81h72M190 81V25h-48m-19 0H73v41M123 16v18m18-18v18M123 25h5m8 0h5"/><path d="M128 25H123M141 25h-5m-8-9v18m8-18v18" stroke-width="2.5"/><g fill="#1d51b8"><circle cx="73" cy="66" r="2"/><circle cx="190" cy="81" r="2"/></g></g>
-<g fill="#264771" font-family="Arial" font-size="12"><text x="17" y="59">IN−</text><text x="17" y="111">IN+</text><text x="214" y="73">OUT</text><text x="107" y="70">−</text><text x="107" y="100">+</text></g></svg>
-<div><div class="small">Journal article &nbsp; / &nbsp; 2025</div>
-<h3>A Noise-Efficient Readout Interface for Capacitive Sensors</h3>
-<p><strong>Your Name</strong> and Coauthor A</p>
-<details><summary>Abstract</summary><p>This example examines the trade-off between noise and power in a capacitive sensor interface. It traces the signal from the sensing element through the front end to the converter input.</p></details></div>
-</article>
-</section>
-<section id="research">
-<h2>Research interests</h2>
-<div class="topics"><div><h3>Data converters</h3><p>How can a converter adapt its resolution and sampling rate to the signal it measures? I study switching schemes and reference circuits for low-energy conversion.</p></div><div><h3>Analog sensor interfaces</h3><p>I explore front ends for capacitive sensors, with an emphasis on how amplifier noise and parasitic capacitance limit the smallest detectable signal.</p></div></div>
-</section>
-<section id="contact"><h2>Contact</h2><a href="mailto:your.name@example.com">your.name@example.com</a></section>
-</main>
-<footer><span>Template preview · All research and profile details are examples.</span><a href="#top">Back to top</a></footer>
-<script>
-// Original illustrative artwork. All coordinates and traces are synthetic.
-let seed=9103;
-function rand(){seed=(seed*16807)%2147483647;return seed/2147483647}
-let trace='M28 115';
-for(let n=0;n<345;n++){
-  let h=117-16*rand()-5*rand()-Math.max(0,1-Math.abs(n-88)/5)*83;
-  if(n===176||n===264)h=76;
-  trace+='L'+(28+n*.62)+' '+h;
-}
-document.querySelector('#spectrum').setAttribute('d',trace);
-const ctx=document.querySelector('#die').getContext('2d');
-ctx.scale(3,3);
-function box(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
-function line(points,c,w=1){
-  ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();
-  points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();
-}
-function gradient(x,y,X,Y,colors){
- const g=ctx.createLinearGradient(x,y,X,Y);colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));return g;
-}
-box(0,0,500,420,gradient(0,0,450,420,['#f5f9ff','#e1eaf7','#edf4fe']));
-for(let k=0;k<510;k+=20){box(k,0,.4,420,'#a8bcd55c');box(0,k,500,.4,'#a8bcd55c')}
-ctx.translate(250,206);
-ctx.shadowColor='#263c6880';ctx.shadowBlur=52;ctx.shadowOffsetY=18;
-box(-152,-152,304,304,'#17294f');ctx.shadowColor='transparent';
-for(let i=0;i<8;i++)box(i-151,i-151,302-2*i,302-2*i,['#0d213f','#92989e','#353a68','#90a5ba','#25406f','#b4cde1','#202d5c','#445779'][i]);
-const gold=['#ac7941','#ffe9ac','#c68e4c','#fff2c7','#c69853'];
-function goldFill(x,y,w,h){return gradient(x,y,x+w,y+h,gold)}
-const colors=['#73bfd2','#edb78b','#8b8cdc','#6595c8','#aaccef','#d6bd90','#5bb6b8','#d7a4be'];
-function block(x,y,w,h,tone,dir=0){
- ctx.save();ctx.translate(x,y);
- if(dir){ctx.translate(w,0);ctx.rotate(Math.PI/2);[w,h]=[h,w]}
- box(0,0,w,h,'#101d4a');box(1.2,1.2,w-2.4,h-2.4,tone);
- for(let i=2;i<w-2;i+=1.75){
-  box(i,2,.56,h-4,'#0a1a46ce');
-  if(rand()>.15)box(i+.58,3,.44,h-6,'#faedc1a8');
- }
- for(let j=3;j<h-1;j+=6.8){
-  box(1,j,w-2,.67,'#1b295ec2');
-  for(let i=2;i<w-5;i+=5.5)box(i,j-1,2.4,.74,colors[Math.floor(rand()*8)]);
- }
- ctx.restore();
-}
-function quadrant(){
- for(let n=0;n<420;n++){
-  let x=rand()*109,y=rand()*111;
-  box(x,y,rand()*12+.6,rand()*3+.4,colors[Math.floor(rand()*8)]);
- }
- for(let n=0;n<16;n++){
-  const x=6+n*6.8;
-  line([[x,122],[x,109],[x+8,101],[x+8,86]],colors[n%8],1);
-  line([[120,x],[105,x],[99,x+6],[88,x+6]],colors[n%8],1);
- }
-}
-box(-122,-122,244,244,'#212658');
-for(let i=0;i<4;i++){quadrant();ctx.rotate(Math.PI/2)}
-for(let i=0;i<4;i++)for(let j=0;j<3;j++){
- block(-105+i*24,-104+j*28,22,25,['#58b1c8','#71b9c9','#62aaca'][j],0);
- block(10+i*24,-104+j*28,22,25,['#7297d1','#8c8ed1','#65a6d0'][j],0);
-}
-for(let i=0;i<7;i++){
- block(-105,10+13.8*i,61,12.8,'#7185c0',1);
- block(44,10+13.8*i,61,12.8,'#71b9ba',1);
-}
-for(let i=0;i<4;i++)for(let j=0;j<5;j++)block(-37+i*19,13+j*18.6,17,17,['#b994a8','#d9988a','#84a4dc','#bc92bb'][i],j%2);
-for(let i=0;i<8;i++)block(-104+i*26,-15,25,19,'#9b95c1',1);
-for(let i=0;i<4;i++){
- for(let j=0;j<7;j++){
-  const d=108+j*1.6;
-  line([[-d+10,d],[d-10,d],[d,d-10],[d,0]],colors[j],.84);
- }
- for(let j=-4;j<=4;j++)box(j*24-1.6,105,3.2,20,goldFill(j*24,104,4,0));
- ctx.rotate(Math.PI/2)
-}
-box(-143,-143,286,286,gradient(-130,-120,108,124,['#33e7ea44','#18245408','#d966e536','#ffac4544','#0545d333']));
-for(let i=0;i<4;i++){
- for(let j=-6;j<=6;j++){
-  let x=j*21.6;
-  box(x-8,-141,16,16,'#192540');box(x-7,-140,14,14,goldFill(x-7,-140,14,14));
-  box(x-5,-138,10,10,'#ecbe76');box(x-4,-137,8,8,goldFill(x-4,-137,8,8));
-  let end=x*2.35;
-  for(let p=0;p<3;p++){
-   ctx.beginPath();ctx.moveTo(x,-133+p*.52);ctx.bezierCurveTo(x*1.06,-164+p*1.3,end*.78,-232,end,-303);
-   ctx.strokeStyle=['#7b552f','#ffe5a0','#cd934e'][p];ctx.lineWidth=[1.6,1.15,.42][p];ctx.stroke()
-  }
-  ctx.beginPath();ctx.arc(x,-133,3,0,2*Math.PI);ctx.fillStyle=goldFill(x-3,-136,6,6);ctx.fill();
- }
- ctx.rotate(Math.PI/2);
-}
-// Keep a static copy when the browser discards the drawing buffer on resize.
-const artwork=new Image(1500,1260);
-artwork.alt=ctx.canvas.getAttribute('aria-label');
-artwork.src=ctx.canvas.toDataURL();
-ctx.canvas.replaceWith(artwork);
-</script>
 </body>
 </html>

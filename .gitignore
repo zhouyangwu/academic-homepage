@@ -1,0 +1,11 @@
+# macOS and local editor state
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local configuration and private drafts
+.env
+.env.*
+private/
+drafts/
